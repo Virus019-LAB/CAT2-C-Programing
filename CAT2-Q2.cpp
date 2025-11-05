@@ -1,3 +1,8 @@
+/*
+NAME:GIDEON WANJOHI NGUNJU
+REG:CT100/G/26133/25
+DESCRIPTION:GROSSPAY-TAXES-NETPAY
+*/
 #include <stdio.h>
 
 int main() {
@@ -34,3 +39,4 @@ int main() {
 
     return 0;
 }
+
